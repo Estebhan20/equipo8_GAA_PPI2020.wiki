@@ -1,1 +1,1 @@
-Welcome to the Reciclemos wiki!
+# Diagrama de Espina de pescado

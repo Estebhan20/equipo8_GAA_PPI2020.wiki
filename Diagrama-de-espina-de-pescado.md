@@ -1,2 +1,2 @@
 # Diagrama de Espina de pescado
-![](file:///C:/Users/Ivan%20Villegas%20G/Downloads/Espina%20de%20pescado.png)
+![](https://github.com/Estebhan20/equipo8_GAA_PPI2020/blob/master/Espina%20de%20pescado.png)

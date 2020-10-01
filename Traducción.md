@@ -1,0 +1,1 @@
+![](https://github.com/Estebhan20/equipo8_GAA_PPI2020/blob/master/Traduccion.png)
